@@ -1,19 +1,18 @@
 Self-study library compact identity — 2026-11-02
 
-The square marks and horizontal wordmarks in this directory are new editable
-SVG companions for the computer-science-self-study repository. The three-book
-stack continues the pastel book palette and navy linework of the existing
-.github/assets/study-books.svg at public commit
-38ae356712139c8da1414c8aa3cb3c15ff6bb1fd in
-xinhi6716/computer-science-self-study. The original six-book illustration and
-all six course icons are preserved unchanged. This is the personal learning
-library identity, separate from Axiom's product families.
+The square marks in this directory are editable SVG companions for the
+computer-science-self-study repository. The three-book stack continues the
+pastel book palette and navy linework of .github/assets/study-books.svg at
+public commit 38ae356712139c8da1414c8aa3cb3c15ff6bb1fd in
+xinhi6716/computer-science-self-study. That illustration, the six course
+icons, and the horizontal wordmarks were later removed from the repository;
+they remain in git history. This is the personal learning library identity,
+separate from Axiom's product families.
 
 Light palette: warm paper #fff9ef, navy linework #34465b, paper border #e4d8c6,
 and pastel books #bdddf2, #c7e8d6, #dcd2f0. The dark companion uses #263443
 with warm-paper text. The books are symbolic learning illustrations, not
 course-completion certificates or claims of academic accreditation.
 
-Lettering uses outlined DejaVu Sans glyphs; FONT_LICENSE.txt preserves the
-font notices. The SVGs contain no remote font, external image, script,
-animation, filter or tracking resource. No existing course art is modified.
+The square marks contain no lettering. The SVGs contain no remote font,
+external image, script, animation, filter or tracking resource.
